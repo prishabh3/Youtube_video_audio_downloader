@@ -1,0 +1,25 @@
+# ClipStream look: system font, warm neutrals, one accent colour.
+# Light/dark follows the Mac's appearance setting (switchable in the ⋮ menu > Settings).
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+font = "-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif"
+headingFont = "-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif"
+baseRadius = "6px"
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#c2461d"
+backgroundColor = "#fbfaf8"
+secondaryBackgroundColor = "#f1efea"
+textColor = "#1f1d1a"
+borderColor = "#e2ded6"
+
+[theme.dark]
+primaryColor = "#e2643a"
+backgroundColor = "#171614"
+secondaryBackgroundColor = "#211f1c"
+textColor = "#ebe9e4"
+borderColor = "#34312c"
